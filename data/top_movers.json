@@ -1,20 +1,38 @@
 [
   {
+    "song_title": "Anne Murray",
+    "artist": "Points",
+    "source_name": "songs",
+    "current_recordings": 236000,
+    "previous_recordings": 15000,
+    "growth": 221000,
+    "hours_window": 24
+  },
+  {
+    "song_title": "Ruth B",
+    "artist": "Points",
+    "source_name": "songs",
+    "current_recordings": 233000,
+    "previous_recordings": 20000,
+    "growth": 213000,
+    "hours_window": 24
+  },
+  {
     "song_title": "Billie Eilish",
     "artist": "Points",
-    "source_name": "playlist",
-    "current_recordings": 82000,
-    "previous_recordings": 81000,
-    "growth": 1000,
+    "source_name": "songs",
+    "current_recordings": 141000,
+    "previous_recordings": 82000,
+    "growth": 59000,
     "hours_window": 24
   },
   {
     "song_title": "Justice/Tame Impala/SZA",
     "artist": "Points",
     "source_name": "playlist",
-    "current_recordings": 30,
-    "previous_recordings": 29,
-    "growth": 1,
+    "current_recordings": 32,
+    "previous_recordings": 30,
+    "growth": 2,
     "hours_window": 24
   },
   {
