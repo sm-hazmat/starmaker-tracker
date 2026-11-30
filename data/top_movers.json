@@ -1,29 +1,11 @@
 [
   {
-    "song_title": "Gracie Abrams",
-    "artist": "Points",
-    "source_name": "songs",
-    "current_recordings": 26000,
-    "previous_recordings": 3000,
-    "growth": 23000,
-    "hours_window": 24
-  },
-  {
     "song_title": "Justice/Tame Impala/SZA",
     "artist": "Points",
     "source_name": "playlist",
-    "current_recordings": 33,
+    "current_recordings": 34,
     "previous_recordings": 30,
-    "growth": 3,
-    "hours_window": 24
-  },
-  {
-    "song_title": "Al Shami",
-    "artist": "Points",
-    "source_name": "playlist",
-    "current_recordings": 1,
-    "previous_recordings": 0,
-    "growth": 1,
+    "growth": 4,
     "hours_window": 24
   }
 ]
