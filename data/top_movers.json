@@ -1,29 +1,47 @@
 [
   {
-    "song_title": "Lewis Capaldi",
+    "song_title": "Mikis Theodorakis",
     "artist": "Points",
     "source_name": "songs",
-    "current_recordings": 301000,
-    "previous_recordings": 155000,
-    "growth": 146000,
+    "current_recordings": 115000,
+    "previous_recordings": 38000,
+    "growth": 77000,
     "hours_window": 24
   },
   {
-    "song_title": "Imagine Dragons",
+    "song_title": "Carrie Underwood",
     "artist": "Points",
     "source_name": "songs",
-    "current_recordings": 144000,
-    "previous_recordings": 14000,
-    "growth": 130000,
+    "current_recordings": 43000,
+    "previous_recordings": 5000,
+    "growth": 38000,
+    "hours_window": 24
+  },
+  {
+    "song_title": "George Strait",
+    "artist": "Points",
+    "source_name": "songs",
+    "current_recordings": 8000,
+    "previous_recordings": 7000,
+    "growth": 1000,
     "hours_window": 24
   },
   {
     "song_title": "BLOK3",
     "artist": "Kirginim",
     "source_name": "playlist",
-    "current_recordings": 290,
-    "previous_recordings": 287,
-    "growth": 3,
+    "current_recordings": 293,
+    "previous_recordings": 288,
+    "growth": 5,
+    "hours_window": 24
+  },
+  {
+    "song_title": "Justice",
+    "artist": "Flower in a hurricane",
+    "source_name": "playlist",
+    "current_recordings": 2,
+    "previous_recordings": 1,
+    "growth": 1,
     "hours_window": 24
   }
 ]
