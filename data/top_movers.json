@@ -1,43 +1,34 @@
 [
   {
-    "song_title": "Mikis Theodorakis",
-    "artist": "Points",
-    "source_name": "songs",
-    "current_recordings": 115000,
-    "previous_recordings": 38000,
-    "growth": 77000,
-    "hours_window": 24
-  },
-  {
-    "song_title": "Carrie Underwood",
-    "artist": "Points",
-    "source_name": "songs",
-    "current_recordings": 43000,
-    "previous_recordings": 5000,
-    "growth": 38000,
-    "hours_window": 24
-  },
-  {
-    "song_title": "George Strait",
-    "artist": "Points",
-    "source_name": "songs",
-    "current_recordings": 8000,
-    "previous_recordings": 7000,
-    "growth": 1000,
-    "hours_window": 24
-  },
-  {
     "song_title": "BLOK3",
     "artist": "Kirginim",
     "source_name": "playlist",
-    "current_recordings": 293,
-    "previous_recordings": 288,
-    "growth": 5,
+    "current_recordings": 296,
+    "previous_recordings": 289,
+    "growth": 7,
+    "hours_window": 24
+  },
+  {
+    "song_title": "ISSAH",
+    "artist": "Points",
+    "source_name": "playlist",
+    "current_recordings": 2,
+    "previous_recordings": 1,
+    "growth": 1,
     "hours_window": 24
   },
   {
     "song_title": "Justice",
     "artist": "Flower in a hurricane",
+    "source_name": "playlist",
+    "current_recordings": 2,
+    "previous_recordings": 1,
+    "growth": 1,
+    "hours_window": 24
+  },
+  {
+    "song_title": "Al Shami",
+    "artist": "Points",
     "source_name": "playlist",
     "current_recordings": 2,
     "previous_recordings": 1,
