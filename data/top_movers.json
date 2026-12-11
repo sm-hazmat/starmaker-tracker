@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "song_title": "Freya Skye",
+    "artist": "crushed",
+    "source_name": "playlist",
+    "current_recordings": 95,
+    "previous_recordings": 84,
+    "growth": 11,
+    "hours_window": 24
+  },
+  {
+    "song_title": "SIENNA SPIRO",
+    "artist": "Points",
+    "source_name": "playlist",
+    "current_recordings": 23,
+    "previous_recordings": 18,
+    "growth": 5,
+    "hours_window": 24
+  },
+  {
+    "song_title": "Zara",
+    "artist": "Points",
+    "source_name": "playlist",
+    "current_recordings": 38,
+    "previous_recordings": 36,
+    "growth": 2,
+    "hours_window": 24
+  }
+]
