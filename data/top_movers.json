@@ -1,20 +1,56 @@
 [
   {
+    "song_title": "Lady Gaga",
+    "artist": "Points",
+    "source_name": "songs",
+    "current_recordings": 294000,
+    "previous_recordings": 100000,
+    "growth": 194000,
+    "hours_window": 24
+  },
+  {
+    "song_title": "Rihanna",
+    "artist": "Points",
+    "source_name": "songs",
+    "current_recordings": 185000,
+    "previous_recordings": 109000,
+    "growth": 76000,
+    "hours_window": 24
+  },
+  {
+    "song_title": "Billie Eilish",
+    "artist": "Points",
+    "source_name": "songs",
+    "current_recordings": 141000,
+    "previous_recordings": 82000,
+    "growth": 59000,
+    "hours_window": 24
+  },
+  {
+    "song_title": "Lil Nas X",
+    "artist": "Points",
+    "source_name": "songs",
+    "current_recordings": 66000,
+    "previous_recordings": 32000,
+    "growth": 34000,
+    "hours_window": 24
+  },
+  {
     "song_title": "Freya Skye",
     "artist": "crushed",
     "source_name": "playlist",
-    "current_recordings": 103,
-    "previous_recordings": 95,
-    "growth": 8,
+    "current_recordings": 116,
+    "previous_recordings": 97,
+    "growth": 19,
     "hours_window": 24
   },
   {
     "song_title": "SIENNA SPIRO",
     "artist": "Points",
     "source_name": "playlist",
-    "current_recordings": 25,
-    "previous_recordings": 23,
-    "growth": 2,
+    "current_recordings": 28,
+    "previous_recordings": 24,
+    "growth": 4,
     "hours_window": 24
   }
 ]
