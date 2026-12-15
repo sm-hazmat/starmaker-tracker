@@ -3,18 +3,27 @@
     "song_title": "Freya Skye",
     "artist": "crushed",
     "source_name": "playlist",
-    "current_recordings": 123,
-    "previous_recordings": 116,
-    "growth": 7,
+    "current_recordings": 127,
+    "previous_recordings": 123,
+    "growth": 4,
+    "hours_window": 24
+  },
+  {
+    "song_title": "Remi Wolf",
+    "artist": "Points",
+    "source_name": "playlist",
+    "current_recordings": 7,
+    "previous_recordings": 4,
+    "growth": 3,
     "hours_window": 24
   },
   {
     "song_title": "SIENNA SPIRO",
     "artist": "Points",
     "source_name": "playlist",
-    "current_recordings": 32,
-    "previous_recordings": 28,
-    "growth": 4,
+    "current_recordings": 33,
+    "previous_recordings": 32,
+    "growth": 1,
     "hours_window": 24
   }
 ]
