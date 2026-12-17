@@ -1,38 +1,56 @@
 [
   {
-    "song_title": "Rihanna",
+    "song_title": "Anne Murray",
     "artist": "Points",
     "source_name": "songs",
-    "current_recordings": 38000,
-    "previous_recordings": 2000,
-    "growth": 36000,
+    "current_recordings": 238000,
+    "previous_recordings": 15000,
+    "growth": 223000,
     "hours_window": 24
   },
   {
-    "song_title": "JVKE",
+    "song_title": "Rihanna",
     "artist": "Points",
     "source_name": "songs",
-    "current_recordings": 54000,
-    "previous_recordings": 33000,
-    "growth": 21000,
+    "current_recordings": 185000,
+    "previous_recordings": 2000,
+    "growth": 183000,
+    "hours_window": 24
+  },
+  {
+    "song_title": "Billie Eilish",
+    "artist": "Points",
+    "source_name": "songs",
+    "current_recordings": 141000,
+    "previous_recordings": 82000,
+    "growth": 59000,
+    "hours_window": 24
+  },
+  {
+    "song_title": "Patsy Cline",
+    "artist": "Points",
+    "source_name": "songs",
+    "current_recordings": 10000,
+    "previous_recordings": 6000,
+    "growth": 4000,
+    "hours_window": 24
+  },
+  {
+    "song_title": "John Legend",
+    "artist": "Points",
+    "source_name": "playlist",
+    "current_recordings": 802000,
+    "previous_recordings": 801000,
+    "growth": 1000,
     "hours_window": 24
   },
   {
     "song_title": "Olivia Rodrigo/Chappell Roan",
     "artist": "Points",
     "source_name": "playlist",
-    "current_recordings": 79,
+    "current_recordings": 81,
     "previous_recordings": 76,
-    "growth": 3,
-    "hours_window": 24
-  },
-  {
-    "song_title": "Nasa Histoires",
-    "artist": "Points",
-    "source_name": "songs",
-    "current_recordings": 962,
-    "previous_recordings": 961,
-    "growth": 1,
+    "growth": 5,
     "hours_window": 24
   },
   {
