@@ -1,11 +1,47 @@
 [
   {
-    "song_title": "Anne Murray",
+    "song_title": "Rihanna",
     "artist": "Points",
     "source_name": "songs",
-    "current_recordings": 238000,
-    "previous_recordings": 237000,
-    "growth": 1000,
+    "current_recordings": 38000,
+    "previous_recordings": 2000,
+    "growth": 36000,
+    "hours_window": 24
+  },
+  {
+    "song_title": "JVKE",
+    "artist": "Points",
+    "source_name": "songs",
+    "current_recordings": 54000,
+    "previous_recordings": 33000,
+    "growth": 21000,
+    "hours_window": 24
+  },
+  {
+    "song_title": "Olivia Rodrigo/Chappell Roan",
+    "artist": "Points",
+    "source_name": "playlist",
+    "current_recordings": 79,
+    "previous_recordings": 76,
+    "growth": 3,
+    "hours_window": 24
+  },
+  {
+    "song_title": "Nasa Histoires",
+    "artist": "Points",
+    "source_name": "songs",
+    "current_recordings": 962,
+    "previous_recordings": 961,
+    "growth": 1,
+    "hours_window": 24
+  },
+  {
+    "song_title": "HUGEL",
+    "artist": "Points",
+    "source_name": "playlist",
+    "current_recordings": 31,
+    "previous_recordings": 30,
+    "growth": 1,
     "hours_window": 24
   }
 ]
