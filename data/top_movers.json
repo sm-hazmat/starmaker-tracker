@@ -13,8 +13,8 @@
     "artist": "Points",
     "source_name": "playlist",
     "current_recordings": 81,
-    "previous_recordings": 78,
-    "growth": 3,
+    "previous_recordings": 79,
+    "growth": 2,
     "hours_window": 24
   },
   {
@@ -23,6 +23,15 @@
     "source_name": "playlist",
     "current_recordings": 431,
     "previous_recordings": 430,
+    "growth": 1,
+    "hours_window": 24
+  },
+  {
+    "song_title": "Thekidszn",
+    "artist": "Points",
+    "source_name": "playlist",
+    "current_recordings": 21,
+    "previous_recordings": 20,
     "growth": 1,
     "hours_window": 24
   }
