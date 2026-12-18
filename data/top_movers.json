@@ -1,37 +1,10 @@
 [
   {
-    "song_title": "Melanie Martinez",
-    "artist": "Points",
-    "source_name": "songs",
-    "current_recordings": 55000,
-    "previous_recordings": 19000,
-    "growth": 36000,
-    "hours_window": 24
-  },
-  {
-    "song_title": "Michael Jackson",
-    "artist": "Points",
-    "source_name": "songs",
-    "current_recordings": 13000,
-    "previous_recordings": 3000,
-    "growth": 10000,
-    "hours_window": 24
-  },
-  {
-    "song_title": "John Legend",
-    "artist": "Points",
-    "source_name": "playlist",
-    "current_recordings": 802000,
-    "previous_recordings": 801000,
-    "growth": 1000,
-    "hours_window": 24
-  },
-  {
     "song_title": "Olivia Rodrigo/Chappell Roan",
     "artist": "Points",
     "source_name": "playlist",
-    "current_recordings": 82,
-    "previous_recordings": 79,
+    "current_recordings": 84,
+    "previous_recordings": 81,
     "growth": 3,
     "hours_window": 24
   },
@@ -41,6 +14,15 @@
     "source_name": "playlist",
     "current_recordings": 22,
     "previous_recordings": 20,
+    "growth": 2,
+    "hours_window": 24
+  },
+  {
+    "song_title": "Justice/The Weeknd",
+    "artist": "Points",
+    "source_name": "playlist",
+    "current_recordings": 11,
+    "previous_recordings": 9,
     "growth": 2,
     "hours_window": 24
   },
