@@ -1,5 +1,14 @@
 [
   {
+    "song_title": "Aurora",
+    "artist": "Points",
+    "source_name": "songs",
+    "current_recordings": 56000,
+    "previous_recordings": 55000,
+    "growth": 1000,
+    "hours_window": 24
+  },
+  {
     "song_title": "Olivia Rodrigo/Chappell Roan",
     "artist": "Points",
     "source_name": "playlist",
@@ -24,15 +33,6 @@
     "current_recordings": 11,
     "previous_recordings": 9,
     "growth": 2,
-    "hours_window": 24
-  },
-  {
-    "song_title": "Dave/Tems",
-    "artist": "Points",
-    "source_name": "playlist",
-    "current_recordings": 431,
-    "previous_recordings": 430,
-    "growth": 1,
     "hours_window": 24
   },
   {
