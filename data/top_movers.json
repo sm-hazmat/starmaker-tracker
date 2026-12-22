@@ -1,11 +1,20 @@
 [
   {
-    "song_title": "KATSEYE",
+    "song_title": "Yaelokre",
     "artist": "Points",
     "source_name": "songs",
-    "current_recordings": 18000,
-    "previous_recordings": 4000,
-    "growth": 14000,
+    "current_recordings": 30000,
+    "previous_recordings": 2000,
+    "growth": 28000,
+    "hours_window": 24
+  },
+  {
+    "song_title": "Dave/Tems",
+    "artist": "Points",
+    "source_name": "playlist",
+    "current_recordings": 433,
+    "previous_recordings": 432,
+    "growth": 1,
     "hours_window": 24
   },
   {
