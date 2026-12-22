@@ -1,11 +1,11 @@
 [
   {
-    "song_title": "Yaelokre",
+    "song_title": "Olivia Rodrigo/Chappell Roan",
     "artist": "Points",
-    "source_name": "songs",
-    "current_recordings": 30000,
-    "previous_recordings": 2000,
-    "growth": 28000,
+    "source_name": "playlist",
+    "current_recordings": 92,
+    "previous_recordings": 90,
+    "growth": 2,
     "hours_window": 24
   },
   {
@@ -18,20 +18,11 @@
     "hours_window": 24
   },
   {
-    "song_title": "Olivia Rodrigo/Chappell Roan",
+    "song_title": "Justice/The Weeknd",
     "artist": "Points",
     "source_name": "playlist",
-    "current_recordings": 90,
-    "previous_recordings": 89,
-    "growth": 1,
-    "hours_window": 24
-  },
-  {
-    "song_title": "Tove Lo",
-    "artist": "Points",
-    "source_name": "playlist",
-    "current_recordings": 8,
-    "previous_recordings": 7,
+    "current_recordings": 17,
+    "previous_recordings": 16,
     "growth": 1,
     "hours_window": 24
   }
