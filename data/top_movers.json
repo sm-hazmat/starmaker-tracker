@@ -1,38 +1,38 @@
 [
   {
-    "song_title": "Imagine Dragons",
+    "song_title": "Lewis Capaldi",
     "artist": "Points",
     "source_name": "songs",
-    "current_recordings": 144000,
-    "previous_recordings": 34000,
-    "growth": 110000,
+    "current_recordings": 215000,
+    "previous_recordings": 155000,
+    "growth": 60000,
     "hours_window": 24
   },
   {
-    "song_title": "James Arthur",
+    "song_title": "Gracie Abrams",
     "artist": "Points",
     "source_name": "songs",
-    "current_recordings": 117000,
-    "previous_recordings": 7000,
-    "growth": 110000,
-    "hours_window": 24
-  },
-  {
-    "song_title": "Billie Eilish",
-    "artist": "Points",
-    "source_name": "songs",
-    "current_recordings": 141000,
-    "previous_recordings": 82000,
-    "growth": 59000,
+    "current_recordings": 9000,
+    "previous_recordings": 3000,
+    "growth": 6000,
     "hours_window": 24
   },
   {
     "song_title": "Finn Askew",
     "artist": "Points",
     "source_name": "playlist",
-    "current_recordings": 40,
-    "previous_recordings": 35,
-    "growth": 5,
+    "current_recordings": 44,
+    "previous_recordings": 36,
+    "growth": 8,
+    "hours_window": 24
+  },
+  {
+    "song_title": "HUGEL",
+    "artist": "Points",
+    "source_name": "playlist",
+    "current_recordings": 33,
+    "previous_recordings": 32,
+    "growth": 1,
     "hours_window": 24
   },
   {
@@ -41,15 +41,6 @@
     "source_name": "playlist",
     "current_recordings": 14,
     "previous_recordings": 13,
-    "growth": 1,
-    "hours_window": 24
-  },
-  {
-    "song_title": "Justice/Tame Impala/SZA",
-    "artist": "Points",
-    "source_name": "playlist",
-    "current_recordings": 4,
-    "previous_recordings": 3,
     "growth": 1,
     "hours_window": 24
   }
