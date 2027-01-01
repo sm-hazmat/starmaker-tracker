@@ -1,19 +1,10 @@
 [
   {
-    "song_title": "Lukas Graham",
-    "artist": "Points",
-    "source_name": "songs",
-    "current_recordings": 142000,
-    "previous_recordings": 53000,
-    "growth": 89000,
-    "hours_window": 24
-  },
-  {
     "song_title": "Finn Askew",
     "artist": "Points",
     "source_name": "playlist",
-    "current_recordings": 45,
-    "previous_recordings": 39,
+    "current_recordings": 46,
+    "previous_recordings": 40,
     "growth": 6,
     "hours_window": 24
   },
@@ -23,15 +14,6 @@
     "source_name": "playlist",
     "current_recordings": 33,
     "previous_recordings": 32,
-    "growth": 1,
-    "hours_window": 24
-  },
-  {
-    "song_title": "Rey Quinto/Peso Pluma",
-    "artist": "Points",
-    "source_name": "playlist",
-    "current_recordings": 14,
-    "previous_recordings": 13,
     "growth": 1,
     "hours_window": 24
   }
