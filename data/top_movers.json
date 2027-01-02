@@ -4,8 +4,17 @@
     "artist": "Points",
     "source_name": "playlist",
     "current_recordings": 50,
-    "previous_recordings": 45,
-    "growth": 5,
+    "previous_recordings": 46,
+    "growth": 4,
+    "hours_window": 24
+  },
+  {
+    "song_title": "Justice/The Weeknd",
+    "artist": "Points",
+    "source_name": "playlist",
+    "current_recordings": 28,
+    "previous_recordings": 26,
+    "growth": 2,
     "hours_window": 24
   },
   {
